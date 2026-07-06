@@ -1,0 +1,389 @@
+/* Room shift / room online list: keep table within viewport, scroll only if needed */
+.roomshift-table-scroll {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border-radius: 8px;
+  border: 1px solid #e8e8e8;
+  background: #fff;
+}
+
+.roomshift-table-scroll table {
+  width: max-content;
+  min-width: 100%;
+  table-layout: auto;
+  font-size: 14px;
+}
+
+.roomshift-table-scroll .MuiTableCell-root {
+  padding: 5px 6px;
+  line-height: 1.3;
+  vertical-align: middle;
+}
+
+/* Address: narrow column, use vertical space (wrap) instead of one long line */
+.roomshift-table-scroll .roomshift-address-col-head {
+  max-width: 90px;
+  white-space: normal !important;
+  line-height: 1.25;
+  vertical-align: bottom;
+}
+
+/* 90px — must match RS_ADDRESS_W in RoomShift.jsx */
+.roomshift-table-scroll .roomshift-address-col,
+.roomshift-table-scroll .roomshift-address-col-filter {
+  max-width: 90px;
+  width: 90px;
+  vertical-align: top;
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+
+.roomshift-table-scroll .roomshift-address-text {
+  display: block;
+  white-space: normal;
+  word-break: normal;
+  overflow-wrap: anywhere;
+  line-height: 1.45;
+  font-size: 13px;
+}
+
+.roomshift-table-scroll .roomshift-filter-address {
+  width: 100%;
+  max-width: 82px;
+  min-height: 36px;
+}
+
+.roomshift-table-scroll .roomshift-filter-guest {
+  width: 100%;
+  max-width: none;
+  min-width: 0;
+  padding: 4px 2px;
+  text-align: center;
+}
+
+.roomshift-table-scroll .roomshift-filter-tight {
+  max-width: none;
+  width: 100%;
+}
+
+/* Customer (Client): fixed sticky width, long Hindi / Latin names wrap vertically like other admin tables */
+.roomshift-table-scroll .roomshift-customer-col-head {
+  max-width: 100px;
+  white-space: normal !important;
+  line-height: 1.25;
+  vertical-align: bottom;
+}
+
+.roomshift-table-scroll td.roomshift-customer-col {
+  vertical-align: top;
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+
+.roomshift-table-scroll .roomshift-customer-text {
+  display: block;
+  white-space: normal;
+  word-break: normal;
+  overflow-wrap: anywhere;
+  line-height: 1.45;
+  font-size: 13px;
+}
+
+/* Stay days — sticky column width matches RS_STAY_W in RoomShift.jsx */
+.roomshift-table-scroll .roomshift-stay-col-head {
+  max-width: 52px;
+  white-space: normal !important;
+  line-height: 1.2;
+  vertical-align: bottom;
+}
+
+.roomshift-table-scroll td.roomshift-stay-cell {
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+
+.roomshift-table-scroll .roomshift-filter-stay {
+  width: 100%;
+  max-width: none;
+  min-width: 0;
+  padding: 4px 2px;
+  text-align: center;
+}
+
+/* Dharamshala: same idea — multi-line in a narrow column instead of one long line */
+.roomshift-table-scroll .roomshift-dharam-col-head {
+  max-width: 118px;
+  min-width: 96px;
+  white-space: normal !important;
+  line-height: 1.25;
+  vertical-align: bottom;
+}
+
+.roomshift-table-scroll .roomshift-dharam-col {
+  max-width: 118px;
+  width: 118px;
+  min-width: 96px;
+  vertical-align: top;
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+
+.roomshift-table-scroll .roomshift-dharam-col-filter {
+  max-width: 118px;
+  width: 118px;
+  vertical-align: top;
+  padding-top: 6px;
+  padding-bottom: 6px;
+}
+
+.roomshift-table-scroll .roomshift-filter-dharam-in {
+  width: 100%;
+  max-width: 110px;
+  min-width: 0;
+  min-height: 32px;
+  box-sizing: border-box;
+}
+
+/* Room No / Rent sticky — widths match RS_ROOM_W / RS_RENT_W in RoomShift.jsx */
+/* Max widths align with RS_ROOM_W / RS_RENT_W in RoomShift.jsx */
+.roomshift-table-scroll .roomshift-room-col-head {
+  max-width: 62px;
+  white-space: normal !important;
+  line-height: 1.2;
+  vertical-align: bottom;
+}
+
+.roomshift-table-scroll .roomshift-rent-col-head {
+  max-width: 66px;
+  white-space: normal !important;
+  line-height: 1.2;
+  vertical-align: bottom;
+}
+
+.roomshift-table-scroll td.roomshift-room-cell {
+  font-size: 13px;
+  padding: 5px 4px;
+}
+
+.roomshift-table-scroll td.roomshift-rent-cell {
+  font-size: 13px;
+  padding: 5px 4px;
+}
+
+.roomshift-table-scroll .roomshift-filter-room,
+.roomshift-table-scroll .roomshift-filter-rent {
+  width: 100%;
+  max-width: none;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+/* Advance / Remaining sticky — widths match RS_ADVANCE_W / RS_REMAINING_W */
+.roomshift-table-scroll .roomshift-advance-col-head,
+.roomshift-table-scroll .roomshift-remaining-col-head {
+  white-space: normal !important;
+  line-height: 1.2;
+  vertical-align: bottom;
+}
+
+.roomshift-table-scroll td.roomshift-amt-cell {
+  font-size: 13px;
+  padding: 5px 4px;
+}
+
+.roomshift-table-scroll .roomshift-filter-advance,
+.roomshift-table-scroll .roomshift-filter-remaining {
+  width: 100%;
+  max-width: none;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+/* PayMode / Add_at / Action — last sticky band; widths match JSX constants */
+.roomshift-table-scroll .roomshift-paymode-col-head,
+.roomshift-table-scroll .roomshift-addat-col-head,
+.roomshift-table-scroll .roomshift-action-col-head {
+  white-space: normal !important;
+  line-height: 1.2;
+  vertical-align: bottom;
+}
+
+.roomshift-table-scroll td.roomshift-paymode-cell {
+  font-size: 13px;
+  padding: 5px 4px;
+}
+
+.roomshift-table-scroll td.roomshift-addat-cell {
+  padding: 5px 4px;
+}
+
+.roomshift-table-scroll td.roomshift-action-cell.roomshift-actions {
+  overflow: visible;
+}
+
+.roomshift-table-scroll .roomshift-filter-pay,
+.roomshift-table-scroll .roomshift-filter-addat {
+  width: 100%;
+  max-width: none;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.roomshift-table-scroll .roomshift-filter-reset {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  padding-left: 4px;
+  padding-right: 4px;
+  font-size: 13px;
+}
+
+.roomshift-table-scroll button.chaneRoom {
+  font-size: 14px;
+  line-height: 1.25;
+  min-height: 32px;
+}
+
+.roomshift-table-scroll .roomshift-dharam-text {
+  display: block;
+  white-space: normal;
+  word-break: normal;
+  overflow-wrap: anywhere;
+  line-height: 1.45;
+  font-size: 13px;
+}
+
+.roomshift-table-scroll .MuiTableCell-head {
+  font-weight: 600;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.roomshift-table-scroll .roomshift-filter-input,
+.roomshift-table-scroll .cuolms_search {
+  width: 100%;
+  max-width: 5.5rem;
+  min-width: 0;
+  font-size: 13px;
+  padding: 5px 7px;
+  box-sizing: border-box;
+}
+
+.roomshift-table-scroll .roomshift-filter-input--wide {
+  max-width: 7.5rem;
+}
+
+.roomshift-table-scroll .roomshift-filter-input--dharam {
+  max-width: 10rem;
+}
+
+.roomshift-table-scroll .roomshift-dt {
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Sticky check-in / check-out: allow line break between date and time (not .roomshift-dt nowrap) */
+.roomshift-table-scroll .roomshift-checkin-col-head,
+.roomshift-table-scroll .roomshift-checkout-col-head {
+  max-width: 96px;
+  white-space: normal !important;
+  line-height: 1.2;
+  vertical-align: bottom;
+}
+
+.roomshift-table-scroll .roomshift-check-datetime {
+  white-space: normal;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+  font-variant-numeric: tabular-nums;
+  font-size: 13px;
+  line-height: 1.4;
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+
+.roomshift-table-scroll .roomshift-filter-date {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.roomshift-table-scroll .roomshift-ellipsis {
+  display: block;
+  max-width: 10rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.roomshift-table-scroll .roomshift-actions {
+  white-space: nowrap;
+}
+
+.roomshift-table-scroll .roomshift-actions img,
+.roomshift-table-scroll .roomshift-actions .MuiSvgIcon-root {
+  vertical-align: middle;
+}
+
+/* Totals: label stacked above amount so both fit narrow sticky columns */
+.roomshift-table-scroll .roomshift-totals-row td.roomshift-totals-amt {
+  overflow: hidden;
+  vertical-align: middle;
+}
+
+.roomshift-table-scroll .roomshift-totals-amt-wrap {
+  display: block;
+  text-align: right;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.roomshift-table-scroll .roomshift-totals-amt-label {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.15;
+  margin-bottom: 2px;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  color: rgba(0, 0, 0, 0.75);
+}
+
+.roomshift-table-scroll .roomshift-totals-amt-value {
+  display: block;
+  font-weight: 800;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  word-break: break-all;
+  line-height: 1.2;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+  box-sizing: border-box;
+}
+
+.chaneRoom{
+width: 100%;
+height: 28px;
+background: #0ABC51;
+border-radius: 5px;
+font-style: normal;
+font-weight: 500;
+font-size: 12px;
+line-height: 18px;
+color: #FFFFFF;
+}
+.cash-donation-container-innser10 {
+    width: 100%;
+    position: relative;
+    flex-wrap: wrap;
+    place-items: center;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    padding-left: 1rem;
+    padding-right: 0rem;
+    line-height: 21px;
+}

@@ -1,0 +1,241 @@
+/**
+ * Hold / Update Hold modal — scoped via .hold-form (no global leakage).
+ */
+
+.hold-form {
+  /* Design tokens */
+  --hold-color-text: #1a1a1a;
+  --hold-color-text-muted: #5c5c5c;
+  --hold-color-border: #c8c6c3;
+  --hold-color-focus: #1976d2;
+  --hold-color-accent: rgba(250, 116, 1, 0.92);
+  --hold-color-accent-hover: rgba(230, 100, 1, 1);
+  --hold-radius: 8px;
+  --hold-radius-sm: 6px;
+  --hold-space-xs: 0.25rem;
+  --hold-space-sm: 0.5rem;
+  --hold-space-md: 1rem;
+  --hold-space-lg: 1.25rem;
+  --hold-field-width: min(100%, 280px);
+  --hold-font-label: 500 0.875rem/1.35 system-ui, -apple-system, 'Segoe UI', Roboto,
+    sans-serif;
+  --hold-font-input: 400 0.875rem/1.4 system-ui, -apple-system, 'Segoe UI', Roboto,
+    sans-serif;
+}
+
+.hold-form,
+.hold-form * {
+  box-sizing: border-box;
+}
+
+.hold-form.cash-donation-div {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  width: 100%;
+}
+
+.hold-form .cash-donation-container-innser {
+  width: 100%;
+  max-width: none;
+  padding-inline: clamp(0.75rem, 1.5vw, 1.5rem);
+  padding-block: 0 0.5rem;
+}
+
+.hold-form .form-div {
+  width: 100%;
+  margin-bottom: var(--hold-space-md);
+}
+
+/* Field rows: flexible grid, wraps on smaller modals */
+.hold-form .form-input-div_add_user {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: var(--hold-space-md) 1.25rem;
+  row-gap: var(--hold-space-md);
+}
+
+.hold-form .inner-input-div2 {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  flex: 1 1 200px;
+  min-width: min(100%, 14rem);
+  max-width: 100%;
+}
+
+.hold-form .inner-input-div2 > label {
+  font: var(--hold-font-label);
+  color: var(--hold-color-text-muted);
+  margin-bottom: var(--hold-space-xs);
+}
+
+/* Align MUI Select / OutlinedInput with text fields */
+.hold-form .MuiInputBase-root {
+  min-height: 40px;
+  border-radius: var(--hold-radius-sm);
+  font: var(--hold-font-input);
+}
+
+.hold-form .MuiOutlinedInput-notchedOutline {
+  border-color: var(--hold-color-border);
+}
+
+.hold-form .MuiInputBase-root:hover .MuiOutlinedInput-notchedOutline {
+  border-color: #a8a6a3;
+}
+
+.hold-form .MuiInputBase-root.Mui-focused .MuiOutlinedInput-notchedOutline {
+  border-color: var(--hold-color-focus);
+  border-width: 1px;
+}
+
+.hold-form .MuiSelect-select {
+  padding-block: 10px;
+}
+
+/* Primary CTA: Check availability */
+.check_babbs_btn {
+  width: 100%;
+  max-width: 265px;
+  min-height: 40px;
+  padding: 0.5rem 1rem;
+  font: 500 0.875rem/1.25 system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-family: 'Poppins', system-ui, sans-serif;
+  color: #fff;
+  background: var(--hold-color-accent);
+  border: none;
+  border-radius: var(--hold-radius-sm);
+  cursor: pointer;
+  transition: background 0.15s ease, transform 0.1s ease;
+}
+
+.check_babbs_btn:hover {
+  background: var(--hold-color-accent-hover);
+}
+
+.check_babbs_btn:focus-visible {
+  outline: 2px solid var(--hold-color-focus);
+  outline-offset: 2px;
+}
+
+.check_babbs_btn:active {
+  transform: scale(0.98);
+}
+
+.check_babbs_btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Room list region */
+.tablescrollbarss {
+  margin-top: var(--hold-space-sm);
+  max-height: min(40vh, 220px);
+  overflow: auto;
+  border: 1px solid var(--hold-color-border);
+  border-radius: var(--hold-radius);
+  background: #fafafa;
+  -webkit-overflow-scrolling: touch;
+}
+
+.hold-form .table_ddd {
+  width: 100%;
+  min-width: min(100%, 960px);
+  border-collapse: collapse;
+  font: var(--hold-font-input);
+}
+
+.hold-form .table_tddd {
+  padding: 0.5rem 0.5rem;
+  border: 1px solid #e0dedb;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.hold-form .table_ddd tr:first-child .table_tddd {
+  font-weight: 600;
+  background: #f0f0f0;
+  color: var(--hold-color-text);
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  box-shadow: 0 1px 0 #e0dedb;
+}
+
+/* Actions */
+.hold-form .save-div-btn {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: var(--hold-space-sm);
+  margin-top: var(--hold-space-lg);
+  padding-block: var(--hold-space-sm);
+}
+
+.hold-form .save-div-btn-btn {
+  min-width: 9.25rem;
+  min-height: 40px;
+  padding: 0.5rem 1rem;
+  font: 600 0.875rem system-ui, sans-serif;
+  color: #fa7401;
+  background: #f1dac6;
+  border: 1px solid #fa7401;
+  border-radius: var(--hold-radius-sm);
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.hold-form .save-div-btn-btn:hover {
+  background: #ffe8d4;
+}
+
+.hold-form .save-div-btn-btn:focus-visible {
+  outline: 2px solid var(--hold-color-focus);
+  outline-offset: 2px;
+}
+
+.hold-form .save-div-btn-btn-cancel {
+  min-width: 9.25rem;
+  min-height: 40px;
+  padding: 0.5rem 1rem;
+  font: 500 0.875rem system-ui, sans-serif;
+  color: #444;
+  background: #fff;
+  border: 1px solid #9b9797;
+  border-radius: var(--hold-radius-sm);
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.hold-form .save-div-btn-btn-cancel:hover {
+  background: #f7f7f7;
+}
+
+.hold-form .save-div-btn-btn-cancel:focus-visible {
+  outline: 2px solid var(--hold-color-focus);
+  outline-offset: 2px;
+}
+
+@media (max-width: 600px) {
+  .hold-form .form-input-div_add_user {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hold-form .inner-input-div2 {
+    min-width: 0;
+    width: 100%;
+  }
+
+  .check_babbs_btn {
+    max-width: 100%;
+  }
+
+  .hold-form .table_ddd {
+    min-width: 100%;
+  }
+}

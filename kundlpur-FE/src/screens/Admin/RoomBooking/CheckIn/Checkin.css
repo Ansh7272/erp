@@ -1,0 +1,413 @@
+.main_div_checkin_div {
+  width: 100%;
+
+  border: 1px solid #c4bfbf;
+  border-radius: 10px;
+  padding: 0.5rem;
+}
+
+.checkin-table-wrapper {
+  width: 100%;
+  border: 1px solid #e3e3e3;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+  /* Same as /admin-panel/Onlycheckin: no inner scroll cage — wide table grows the page
+     width so the main window horizontal scrollbar (bottom of viewport) pans the grid. */
+  overflow: visible;
+}
+
+.checkin-table {
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.checkin-table .MuiTableHead-root {
+  background: #f6f7fb;
+}
+
+.checkin-table .MuiTableHead-root .MuiTableCell-root {
+  font-weight: 700;
+  color: #263238;
+  padding: 12px 10px;
+  border-bottom: 1px solid #e1e5ea;
+  white-space: nowrap;
+}
+
+.checkin-table .MuiTableBody-root .MuiTableCell-root {
+  padding: 12px 10px;
+  border-bottom: 1px solid #edf0f3;
+  color: #37474f;
+  font-size: 14px;
+}
+
+.checkin-table .MuiTableBody-root .MuiTableRow-root:nth-child(even) {
+  background: #fafbfc;
+}
+
+.checkin-table .MuiTableBody-root .MuiTableRow-root:hover {
+  background: #f2f6ff;
+}
+
+.checkin-table-filter-row .MuiTableCell-root {
+  background: #ffffff;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+.checkin-table-filter-row input,
+.checkin-table-filter-row select {
+  width: 100%;
+  min-width: 90px;
+  height: 34px;
+  padding: 6px 8px;
+  border: 1px solid #cfd8dc;
+  border-radius: 6px;
+  background: #ffffff;
+  font-size: 13px;
+}
+
+.checkin-table-filter-row input:focus,
+.checkin-table-filter-row select:focus {
+  outline: none;
+  border-color: #5c9dff;
+  box-shadow: 0 0 0 2px rgba(92, 157, 255, 0.15);
+}
+
+/* ID Number ↔ Guest spacing (Newcheckin) */
+.checkin-table .checkin-col-id-number {
+  min-width: 9.5rem;
+  max-width: 15rem;
+  padding-right: 18px;
+  vertical-align: top;
+}
+
+.checkin-table .checkin-col-id-number .checkin-col-id-number-inner {
+  min-width: 7rem;
+  max-width: 14rem;
+  word-break: break-word;
+  white-space: normal;
+}
+
+.checkin-table .checkin-col-guest {
+  min-width: 3.5rem;
+  width: 4.25rem;
+  padding-left: 10px;
+  text-align: center;
+  vertical-align: top;
+}
+
+.checkin-table .checkin-col-guest .checkin-col-guest-inner {
+  min-width: 2.5rem;
+  margin: 0 auto;
+}
+
+.main_div_checkin_div1 {
+  width: 100%;
+  height: 120px;
+  border: 1px solid #c4bfbf;
+  border-radius: 10px;
+  margin-top: 0.5rem;
+  padding: 0.5rem;
+}
+.date_and_time_div {
+  width: 24.5%;
+  display: flex;
+  justify-content: space-between;
+}
+.date_and_time_divinput {
+  width: 130px;
+  height: 35px;
+  background: #ffffff;
+  border: 1px solid #c5bfbf;
+  border-radius: 7px;
+}
+.inpur_div_room {
+  display: flex;
+  flex-direction: column;
+}
+
+.inpur_div_room label {
+  margin-bottom: 0.2rem;
+  margin-top: 0.2rem;
+}
+
+.minddle_div_room {
+  display: flex;
+  justify-content: space-between;
+}
+
+.minddle_div_room_innear {
+  display: flex;
+  flex-direction: column;
+}
+
+.minddle_div_room_innearinput {
+  width: 280px;
+  height: 20px;
+  color:'black';
+  background: #ffffff;
+  border: 1px solid #c5bfbf;
+  border-radius: 7px;
+  padding-left: 0.8rem;
+}
+
+.minddle_div_room_innear input:focus {
+  outline: 0.3px solid blue;
+}
+
+.minddle_div_room_innear label {
+  margin-bottom: 0.2rem;
+  margin-top: 0.2rem;
+}
+
+.minddle_div_room_innear_adddress {
+  display: flex;
+  flex-direction: column;
+}
+
+.minddle_div_room_innear_adddress input {
+  width: 44.5rem!important;
+  height: 37px!important;
+  font-size: 15px;
+  background: #ffffff;
+  border: 1px solid #c4bfbf;
+  border-radius: 7px;
+  color: #B8B8B8;
+  padding-left: 0.8rem;
+}
+
+.minddle_div_room_innear_adddress input:focus {
+  outline: 0.3px solid blue;
+}
+
+.minddle_div_room_innear_adddress label {
+  margin-bottom: 0.2rem;
+  margin-top: 0.2rem;
+}
+.inpur_div_room_add input {
+  width: 80px;
+  height: 35px;
+  background: #ffffff;
+  border: 1px solid #c4bfbf;
+  border-radius: 7px;
+  padding-left: 1rem;
+}
+.inpur_div_room_add select {
+  width: 80px;
+  height: 35px;
+  background: #ffffff;
+  border: 1px solid #c4bfbf;
+  border-radius: 7px;
+}
+.inpur_div_room_add select:focus {
+  outline: 0.3px solid blue;
+}
+.inpur_div_room_add label {
+  margin-bottom: 0.2rem;
+  margin-top: 0.2rem;
+}
+.date_and_time_div_add {
+  display: flex;
+  margin-left: 5rem;
+  justify-content: space-between;
+}
+.inpur_div_room_add input:focus {
+  outline: 0.3px solid blue;
+}
+
+.main_Btotn_check_div {
+  display: flex;
+  justify-content: space-between;
+}
+.number_inera_div {
+  display: flex;
+  flex-direction: column;
+}
+.main_ddsh_div {
+  display: flex;
+  justify-content: space-between;
+  width: 62%;
+}
+.number_inera_div input {
+  width: 330px;
+  height: 35px;
+  left: 873px;
+  top: 710px;
+padding-left: 0.8rem;
+  background: #f1f0f0;
+  border-radius: 4px;
+  border: 1px solid #dedede;
+}
+
+.number_inera_div input:focus {
+  outline: 0.3px solid blue;
+}
+
+
+.main_Btotn_check_div_input {
+  display: flex;
+  flex-direction: column;
+}
+
+.main_Btotn_check_div_input input {
+  width: 170px;
+  height: 35px;
+  padding-left: 0.8rem;
+  background: #ffffff;
+  border: 1px solid #dedede;
+  border-radius: 4px;
+  color: black;
+}
+.main_Btotn_check_div_input input:focus{
+  outline: 0.3px solid blue;
+}
+
+
+.main_amin_gain{
+  display: flex;
+  margin-bottom: 1rem;
+}
+
+.main_amin_gain1{
+  width: 225px;
+  height: 40px;
+  background: #FDC99C;
+  border-radius: 7px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 1rem;
+  font-weight: 600;
+  color: #05313C;
+}
+
+.main_amin_gain2{
+  width: 225px;
+  height: 40px;
+  background: #FDC99C;
+  border-radius: 7px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 1rem;
+}
+
+.cash_div_room_book{
+  background: #F1DAC6;
+  border: 1px solid #FA7401;
+  border-radius: 7px;
+  width: 6rem;
+  height: 27px;
+  margin-right: 1rem;
+}
+.online_div_room_book{
+  background: #F1DAC6;
+  border: 1px solid #FA7401;
+  border-radius: 7px;
+  width: 6rem;
+  height: 27px;
+  margin-left: 1rem;
+}
+
+.online_div_room_bookContinue{
+  background: #F1DAC6;
+  border: 1px solid #FA7401;
+  border-radius: 7px;
+  width: 8rem;
+  height: 27px;
+  margin-left: 1rem;
+}
+.cash_div_room_book_disable{
+  background: #FFFFFF;
+  border: 1px solid #9B9797;
+  border-radius: 7px;
+  width: 6rem;
+  height: 27px;
+}
+
+/* -------------------------------------------------------------------------
+ * CheckinForm.jsx — Dharamshala / Category / Check Availability strip.
+ * The Check In Modal paper (Newcheckin / CheckIn) is the vertical scroll
+ * container (maxHeight + overflow-y), so this wrapper must NOT add a second
+ * nested scroll/max-height trap (sticky works against the modal paper).
+ * ------------------------------------------------------------------------- */
+.checkin-form-scroll-region {
+  overflow-x: hidden;
+  padding-top: 0.375rem;
+  padding-bottom: 1.25rem;
+  box-sizing: border-box;
+}
+
+.checkin-form-availability-strip {
+  position: sticky;
+  top: -1px;
+  z-index: 5;
+  margin: 0 0 0.5rem;
+  padding: 0.35rem 0 0.5rem;
+  background: #ffffff;
+  border-bottom: 1px solid #ececec;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+.checkin-form-availability-strip .form-input-div_add_user {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 0.65rem 1rem;
+}
+
+.checkin-form-availability-strip .inner-input-div2 {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  flex: 1 1 178px;
+  min-width: min(100%, 12rem);
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.checkin-form-availability-strip .check_babbs_btn {
+  width: 100%;
+  max-width: 266px;
+  min-height: 40px;
+  padding: 0.5rem 1rem;
+  font: 500 0.875rem/1.25 'Poppins', system-ui, -apple-system, 'Segoe UI', Roboto,
+    sans-serif;
+  color: #ffffff;
+  background: rgba(250, 116, 1, 0.92);
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.15s ease, transform 0.1s ease;
+}
+
+.checkin-form-availability-strip .check_babbs_btn:hover {
+  background: rgba(230, 100, 1, 1);
+}
+
+.checkin-form-availability-strip .check_babbs_btn:focus-visible {
+  outline: 2px solid #1976d2;
+  outline-offset: 2px;
+}
+
+.checkin-form-availability-strip .check_babbs_btn:active {
+  transform: scale(0.98);
+}
+
+.checkin-form-availability-strip .check_babbs_btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+@media (max-width: 680px) {
+  .checkin-form-availability-strip .form-input-div_add_user {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .checkin-form-availability-strip .check_babbs_btn {
+    max-width: none;
+  }
+}

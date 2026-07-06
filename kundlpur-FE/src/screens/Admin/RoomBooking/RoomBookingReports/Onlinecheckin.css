@@ -1,0 +1,73 @@
+/* Fit online check-in report table to the content area without horizontal page scroll */
+.onlinecheckin-table-wrap.table-div-maain {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  display: block;
+}
+
+.onlinecheckin-table-wrap {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.onlinecheckin-table-wrap .MuiTable-root {
+  table-layout: fixed;
+  width: 100%;
+}
+
+.onlinecheckin-table-wrap .MuiTableCell-root {
+  padding: 6px 6px;
+  font-size: 14px;
+  line-height: 1.35;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+  vertical-align: top;
+}
+
+.onlinecheckin-table-wrap .MuiTableCell-head {
+  font-size: 13px;
+  font-weight: 600;
+  white-space: normal;
+  line-height: 1.25;
+  hyphens: auto;
+}
+
+.onlinecheckin-table-wrap input.cuolms_search,
+.onlinecheckin-table-wrap input[type='date'],
+.onlinecheckin-table-wrap input[type='text'] {
+  max-width: 100%;
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  font-size: 13px;
+}
+
+.onlinecheckin-table-wrap .och-online-action-cell {
+  padding: 2px 2px !important;
+  vertical-align: middle !important;
+}
+
+.onlinecheckin-table-wrap .och-online-action-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+}
+
+.onlinecheckin-table-wrap .och-online-action-inner img {
+  width: 24px !important;
+  height: 24px !important;
+  margin-right: 0 !important;
+  object-fit: contain;
+}
+
+.onlinecheckin-table-wrap .och-online-action-inner .MuiSvgIcon-root {
+  font-size: 24px !important;
+}
+
+.onlinecheckin-table-wrap .MuiTablePagination-root {
+  font-size: 14px;
+}

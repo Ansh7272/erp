@@ -1,0 +1,87 @@
+/* Keep check-in reports table within the content width (avoid page horizontal scroll) */
+.checkin-reports-table-wrap.table-div-maain {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  display: block;
+}
+
+.checkin-reports-table-wrap {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.checkin-reports-table-wrap .MuiTable-root {
+  table-layout: fixed;
+  width: 100%;
+}
+
+.checkin-reports-table-wrap .MuiTableCell-root {
+  padding: 6px 6px;
+  font-size: 14px;
+  line-height: 1.35;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+  vertical-align: top;
+}
+
+.checkin-reports-table-wrap .MuiTableCell-head {
+  font-size: 13px;
+  font-weight: 600;
+  white-space: normal;
+  line-height: 1.25;
+}
+
+.checkin-reports-table-wrap input.cuolms_search,
+.checkin-reports-table-wrap select.cuolms_search,
+.checkin-reports-table-wrap input[type='date'],
+.checkin-reports-table-wrap input[type='text'] {
+  max-width: 100%;
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  font-size: 13px;
+}
+
+.checkin-reports-table-wrap .checkin-reports-datetime {
+  line-height: 1.3;
+  font-variant-numeric: tabular-nums;
+}
+
+.checkin-reports-table-wrap .checkin-reports-action-cell {
+  padding: 4px 2px !important;
+  vertical-align: middle !important;
+}
+
+.checkin-reports-table-wrap .checkin-reports-action-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.checkin-reports-table-wrap .checkin-reports-action-inner img {
+  width: 24px !important;
+  height: 24px !important;
+  margin-right: 0 !important;
+  object-fit: contain;
+  cursor: pointer;
+}
+
+.checkin-reports-table-wrap .checkin-reports-roomnums {
+  word-wrap: break-word;
+  max-width: 100%;
+}
+
+.checkin-reports-table-wrap .MuiTablePagination-root {
+  font-size: 14px;
+}
+
+.checkin-reports-table-wrap button.chaneRoom {
+  width: 100%;
+  max-width: 5rem;
+  font-size: 13px;
+  padding: 3px 5px;
+}
